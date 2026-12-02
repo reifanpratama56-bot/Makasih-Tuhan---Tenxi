@@ -1,0 +1,43 @@
+import sys
+import time
+
+def jalanin_lirik():
+    lirik = [
+        ("\nAku taruhan ", 0.09, 0.2),
+        ("Tapi gak pake uang ", 0.09, 0.4),
+        ("Dulu hidup susah ", 0.08, 0.1),
+        ("Kejar semua peluang ", 0.09, 0.1),
+        ("Sekarang ku menang ", 0.08, 0.1),
+        ("Ambil gelas ku tuang ", 0.09, 0.2),
+        ("Fokus ku kerja ", 0.09, 0.2), 
+        ("Bukan perempuan ", 0.12, 0.5),
+        ("Cuman cuan", 0.12, 0.5),
+        ("Kayak Puan", 0.12, 0.5),
+        ("Yeah i'm the one", 0.1, 0.5),
+        ("Gada lawan", 0.1, 0.4),
+        ("Makasih tuhan", 0.09, 0.4),
+        ("Sekarang ku have fun", 0.08, 0.4),
+        ("Udah kebeli", 0.08, 0.1),
+        ("Ku gak mau refund", 0.11, 0.6),
+       
+           
+    ]
+
+    print("\n== Makasih Tuhan - Tenxi ==")
+    time.sleep(0.1)
+
+    for baris_lagu, delay_karakter, delay_setelah in lirik:
+
+        # Efek mengetik per karakter
+        for karakter in baris_lagu:
+            print(karakter, end="")
+            sys.stdout.flush()
+            time.sleep(delay_karakter)
+
+        # Jeda mengikuti perpindahan nada/lirik
+        time.sleep(delay_setelah)
+        print("")
+
+    print("// Code by Fanncode ")
+
+jalanin_lirik()
